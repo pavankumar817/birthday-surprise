@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Chinna ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="icon" type="image/png" href="Fullmoon.png.png">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- Loading Screen -->
+
+<div id="loading">
+
+    <h1>✨ Preparing Something Special ✨</h1>
+
+    <div class="loader">
+
+        <div class="progress"></div>
+
+    </div>
+
+</div>
+
+<!-- Stars -->
+
+<div class="stars"></div>
+
+<div class="shooting-stars">
+
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+
+</div>
+
+<!-- Moon -->
+
+<div class="moon"></div>
+
+<!-- Main Website -->
+<div class="balloon balloon1"><span></span></div>
+<div class="balloon balloon2"><span></span></div>
+<div class="balloon balloon3"><span></span></div>
+<div class="balloon balloon4"><span></span></div>
+<div class="balloon balloon5"><span></span></div>
+
+<div id="main">
+
+<div class="glass">
+
+    <!-- Welcome Screen -->
+    <div id="welcomeScreen">
+
+        <h1 class="title">
+            Happy Birthday
+        </h1>
+
+        <h2>Chinna ❤️</h2>
+
+        <p id="typing"></p>
+
+        <button id="continue">
+            Continue 🐣
+        </button>
+
+    </div>
+
+    <!-- Gift Screen -->
+    <div id="giftScreen" style="display:none;">
+
+        <h2>Your Birthday Gift 🎁</h2>
+
+        <div id="giftBox">
+            🎁
+        </div>
+
+        <p>
+            Click the gift to open your surprise.
+        </p>
+
+    </div>
+
+    <!-- Letter Screen -->
+    <div id="letterScreen" style="display:none;">
+
+        <h1>🎉 Happy Birthday 🎉</h1>
+
+        <p>
+            Dear <b>Chinna</b>,
+        </p>
+
+        <p>
+            Happy Birthday! 🌸
+        </p>
+
+        <p>
+            I sincerely hope this year brings you
+            happiness, success, peace,
+            and beautiful memories.
+        </p>
+
+        <p>
+            Thank you for the moments we once shared.
+        </p>
+
+        <p>
+            No matter where life takes us,
+            I genuinely wish you
+            a wonderful future.
+        </p>
+
+        <p>
+            Keep smiling.
+        </p>
+
+        <h3>
+            ❤️ From Someone Who Wishes You Well ❤️
+        </h3>
+
+        <br>
+
+<div class="letter-buttons">
+
+    <button id="backGallery">
+        📸 View Memories Again
+    </button>
+
+    <button id="finishBtn">
+        💌 Letter
+    </button>
+
+</div>
+
+        <button id="letterScrollHint" type="button" aria-label="Scroll down to continue reading" hidden>
+            &#8595;
+        </button>
+
+    </div>
+    
+    <div id="galleryScreen" style="display:none;">
+
+    <div class="sparkles">
+
+        <span class="sparkle s1">✨</span>
+        <span class="sparkle s2">⭐</span>
+        <span class="sparkle s3">🌟</span>
+        <span class="sparkle s4">✨</span>
+        <span class="sparkle s5">⭐</span>
+        <span class="sparkle s6">🌟</span>    
+
+    </div>
+        <div class="particles">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <h2>📸 Beautiful Memories</h2>
+
+        <div class="gallery">
+
+            <div class="photo-frame">
+
+               <img id="slideImage" src="photos/pic1.jpeg">
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <button id="finalBtn">
+
+            Continue 🐥
+
+        </button>
+
+    </div>
+</div>
+</div>
+<div id="finalScreen" style="display:none;">
+
+    <div id="countdown">3</div>
+
+    <div class="final-overlay">
+
+        <div class="final-title-wrap">
+            <h1 class="final-title">
+                🎉 Happy Birthday 🎉
+            </h1>
+
+            <h2 class="final-name">
+                Chinna ❤️
+            </h2>
+        </div>
+
+        <p class="final-message">
+            Naku telusu,nenu message or call chesina neku nachadhu ani,
+            kani nee birthday kadha nenu wish cheyakunda undalenu,
+            Endhuku ante nuvvu ante naku chala istam chinna, nuvu nannu istapadakapoyina parvaledhu
+            nenu matram ninnu premistuney unta eppudu kuda ,ala ani disturb cheyanu neeku dhooram gane unta,
+            ippudu nenu call chesina nato maatladavu,eeroju nee mood ni happiness ni spoil cheyali anukovadam ledhu
+            And idhe last brithday wish chinna naa nunchi..Ippudu nenu emaina tappu ga maatladi,
+            ninnu disturb chesi untey I'm sorry.Anyway "HAPPY BIRTHDAY CHINNA🎂".
+            <br><br>
+
+            Keep smiling always. 🙂
+        </p>
+
+        <h3 class="final-from">
+            ❤️ From Someone Who Wishes You Well ❤️
+        </h3>
+
+        <button id="replayBtn">
+            📸 Watch Memories Again
+        </button>
+
+    </div>
+
+</div>
+<audio id="music" loop>
+
+    <source src="music/The-Metro-Proposal-MassTamilan.dev.mp3" type="audio/mpeg">
+
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
